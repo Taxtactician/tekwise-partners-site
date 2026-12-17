@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Free Special Needs Estate Planning Workshop, Feb. 17 in Centennial | TekWise Partners</title>
+  <meta name="description" content="Free one-hour workshop for families of a loved one with special needs: special needs trusts, protecting SSI and Medicaid, ABLE accounts and guardianship. Feb. 17, 2027 in Centennial.">
+  <link rel="canonical" href="https://tekwisepartners.com/special-needs-workshop.html">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#3e4a5d">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TekWise Partners">
+  <meta property="og:title" content="Free Special Needs Estate Planning Workshop: Feb. 17 in Centennial">
+  <meta property="og:description" content="Learn how to provide for your loved one for life without putting their benefits at risk. Free, one hour, seating is limited.">
+  <meta property="og:url" content="https://tekwisepartners.com/special-needs-workshop.html">
+  <meta property="og:image" content="https://tekwisepartners.com/img/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* Signup page */
+    .signup-hero .wrap { display: grid; grid-template-columns: 1.1fr 1fr; gap: 48px; align-items: start; }
+    .signup-hero .badges { display: flex; flex-wrap: wrap; gap: 10px; margin: 22px 0 0; padding: 0; list-style: none; }
+    .signup-hero .badges li { background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.25); padding: 6px 14px; border-radius: 999px; font-size: .85rem; }
+    .form-card { background: #fff; color: var(--ink); padding: 30px 28px; border-radius: 4px; box-shadow: 0 18px 40px rgba(0,0,0,.18); border-top: 4px solid var(--blue); }
+    .page-hero .form-card p { color: var(--muted); font-size: .9rem; max-width: none; }
+    .page-hero .form-card p.fine { font-size: .75rem; }
+    .page-hero .form-card .when { color: var(--ink); }
+    .form-card h2 { font-size: 1.4rem; margin-bottom: 4px; }
+    .form-card .sub { color: var(--muted); font-size: .9rem; margin-bottom: 18px; }
+    .row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .field { margin-bottom: 14px; }
+    .field label, .field legend { display: block; font-size: .85rem; font-weight: 500; color: var(--heading); margin-bottom: 5px; padding: 0; }
+    .field .opt { font-weight: 400; color: var(--muted); }
+    .field input, .field select, .field textarea {
+      width: 100%; font: inherit; font-size: .95rem; padding: 10px 12px; border: 1px solid #cdd3da; border-radius: 4px; background: #fff; color: var(--ink);
+    }
+    .field textarea { min-height: 76px; resize: vertical; }
+    .field input:focus, .field select:focus, .field textarea:focus { outline: 2px solid var(--blue); outline-offset: 0; border-color: var(--blue); }
+    fieldset.field { border: 0; margin: 0 0 14px; padding: 0; min-width: 0; }
+    .sessions { display: grid; gap: 8px; }
+    .field .session { display: flex; margin: 0; font-weight: 400; font-size: inherit; gap: 12px; align-items: flex-start; border: 1px solid #cdd3da; border-radius: 4px; padding: 11px 13px; cursor: pointer; transition: border-color .15s, background .15s; }
+    .session:hover { border-color: var(--blue); }
+    .session input { margin-top: 5px; accent-color: var(--blue); width: auto; }
+    .session:has(input:checked) { border-color: var(--blue); background: #f2f7fc; box-shadow: inset 3px 0 0 var(--blue); }
+    .session.full { opacity: .55; cursor: not-allowed; }
+    .session strong { display: block; font-weight: 500; color: var(--heading); font-size: .93rem; line-height: 1.4; }
+    .session span { display: block; font-size: .82rem; color: var(--muted); line-height: 1.45; }
+    .session .left { color: #a8571c; font-weight: 500; }
+    .check { display: flex; gap: 10px; align-items: flex-start; font-size: .85rem; color: var(--muted); margin: 4px 0 16px; }
+    .check input { margin-top: 4px; accent-color: var(--blue); }
+    .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+    button.btn { cursor: pointer; font-family: inherit; }
+    button.btn[disabled] { opacity: .65; cursor: wait; }
+    .msg { font-size: .88rem; margin-top: 12px; padding: 10px 12px; border-radius: 4px; display: none; }
+    .msg.error { display: block; background: #fdecea; color: #8a1f11; }
+    .fine { font-size: .75rem; color: var(--muted); margin: 12px 0 0; line-height: 1.5; }
+    .success { text-align: center; padding: 16px 4px; }
+    .success .tick { width: 64px; height: 64px; border-radius: 50%; background: var(--blue); display: grid; place-items: center; margin: 0 auto 16px; }
+    .success .tick svg { width: 30px; height: 30px; }
+    .success p { color: var(--muted); }
+    .success .when { background: #f2f7fc; border-left: 3px solid var(--blue); padding: 12px 14px; text-align: left; color: var(--ink); font-size: .92rem; margin: 16px 0; }
+    .loading { color: var(--muted); font-size: .88rem; padding: 10px 0; }
+    @media (max-width: 860px) {
+      .signup-hero .wrap { grid-template-columns: 1fr; }
+      .row { grid-template-columns: 1fr; gap: 0; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <img src="img/tekwise-symbol-white.png" alt="" width="38" height="38">
+        <span class="brand-name">TekWise<small>Partners</small></span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="index.html#services">About TekWise Partners</a>
+        <a href="estate-planning.html">Estate Planning</a>
+        <a href="index.html#contact">Contact</a>
+        <a class="nav-cta" href="https://calendly.com/tekwisefinancial/insuranceandincomeplanning" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg>Book a Call Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero signup-hero">
+      <div class="wrap">
+        <div>
+          <p class="eyebrow">Free Workshop · Wednesday, February 17, 2027 · Centennial</p>
+          <h1>Plan for Your Loved One's Future, and Protect Their Benefits</h1>
+          <p>A free one-hour workshop for parents, grandparents and caregivers of a child or adult with special needs. Learn how a <strong>special needs trust</strong>, <strong>ABLE accounts</strong> and the right legal documents can provide for your loved one for life, without putting <strong>SSI or Medicaid</strong> at risk.</p>
+          <ul class="badges">
+            <li>100% free</li>
+            <li>6:30–7:30 PM</li>
+            <li>Seating is limited</li>
+          </ul>
+        </div>
+
+        <div class="form-card" id="signup">
+          <div id="form-view">
+            <h2>Reserve Your Seat</h2>
+            <p class="sub">Takes less than a minute. We'll email your confirmation right away.</p>
+            <form id="signup-form" novalidate>
+              <div class="row">
+                <div class="field">
+                  <label for="firstName">First name</label>
+                  <input id="firstName" name="firstName" autocomplete="given-name" required>
+                </div>
+                <div class="field">
+                  <label for="lastName">Last name</label>
+                  <input id="lastName" name="lastName" autocomplete="family-name" required>
+                </div>
+              </div>
+              <div class="row">
+                <div class="field">
+                  <label for="email">Email</label>
+                  <input id="email" name="email" type="email" autocomplete="email" required>
+                </div>
+                <div class="field">
+                  <label for="phone">Phone <span class="opt">(optional)</span></label>
+                  <input id="phone" name="phone" type="tel" autocomplete="tel">
+                </div>
+              </div>
+
+              <fieldset class="field">
+                <legend>Workshop date</legend>
+                <div class="sessions" id="sessions"><div class="loading">Loading available dates…</div></div>
+              </fieldset>
+
+              <div class="row">
+                <div class="field">
+                  <label for="guests">Bringing a guest?</label>
+                  <select id="guests" name="guests">
+                    <option value="0">Just me</option>
+                    <option value="1">Me + 1 guest</option>
+                    <option value="2">Me + 2 guests</option>
+                    <option value="3">Me + 3 guests</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="howHeard">How did you hear about us? <span class="opt">(optional)</span></label>
+                  <select id="howHeard" name="howHeard">
+                    <option value="">Choose one</option>
+                    <option>Facebook</option>
+                    <option>Instagram</option>
+                    <option>LinkedIn</option>
+                    <option>Friend or family</option>
+                    <option>Mailer or flyer</option>
+                    <option>Google search</option>
+                    <option>Other</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="questions">Anything you'd like us to cover, or your loved one's age? <span class="opt">(optional)</span></label>
+                <textarea id="questions" name="questions" maxlength="1000"></textarea>
+              </div>
+
+              <label class="check"><input type="checkbox" name="optIn" value="yes" checked> Send me occasional emails about future workshops and planning tips. You can unsubscribe anytime.</label>
+
+              <div class="hp" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+
+              <button class="btn btn-primary btn-block" type="submit" id="submit-btn">Reserve My Free Seat</button>
+              <div class="msg" id="msg" role="alert"></div>
+              <p class="fine">We'll use your information to confirm your seat and send workshop reminders. We never sell your information. Educational workshop only. TekWise Partners does not provide legal or tax advice.</p>
+            </form>
+          </div>
+
+          <div id="success-view" class="success" hidden>
+            <div class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><path d="M5 12l5 5 9-10"/></svg></div>
+            <h2>You're registered!</h2>
+            <div class="when" id="success-when"></div>
+            <p>A confirmation email with a calendar invite is on its way. Check your spam folder if you don't see it in a few minutes.</p>
+            <p>Want a head start? Try the <a href="https://umustsee.net/KWM9HJ" target="_blank" rel="noopener">Estate Planning Checkup</a>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap grid grid-2">
+        <div>
+          <p class="eyebrow">What You'll Learn</p>
+          <h2>One Hour That Can Protect a Lifetime</h2>
+          <p>Many families don't learn until it's too late that an inheritance, a life insurance payout or even a well-meant gift from Grandma can disqualify a loved one from SSI and Medicaid. In one evening we'll show you how to avoid that, and how to make sure someone you trust is ready to step in when you can't.</p>
+          <a class="btn btn-primary" href="#signup">Reserve My Seat</a>
+        </div>
+        <div class="card">
+          <h3>Special Needs Trusts</h3>
+          <ul class="checklist">
+            <li>How a supplemental needs trust works</li>
+            <li>Providing for extras without losing SSI or Medicaid</li>
+            <li>Choosing a trustee, and a backup</li>
+          </ul>
+        </div>
+      </div>
+      <div class="wrap grid grid-2" style="margin-top:22px">
+        <div class="card">
+          <h3>Protecting Benefits</h3>
+          <ul class="checklist">
+            <li>Common mistakes with wills, beneficiaries and gifts</li>
+            <li>ABLE accounts and how they work with a trust</li>
+            <li>Telling grandparents and relatives how to give safely</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>When You Can't Be There</h3>
+          <ul class="checklist">
+            <li>Guardianship and alternatives when your child turns 18</li>
+            <li>Writing a letter of intent for future caregivers</li>
+            <li>Funding the plan so the money is there when it's needed</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt">
+      <div class="wrap grid grid-2">
+        <div>
+          <p class="eyebrow">Your Presenter</p>
+          <h2>Evan Frazier</h2>
+          <p>Evan is the owner of TekWise Partners and leads our estate planning workshops. He'll walk you through each topic in plain English. If you'd like to talk about your own family's situation, you can book a free one-on-one conversation after the workshop.</p>
+        </div>
+        <div class="callout">
+          <strong>Wednesday, February 17, 2027 · 6:30–7:30 PM</strong><br>
+          Panorama Point, 9200 E Mineral Ave, Centennial, CO 80112<br>
+          The room is right inside the front door, and our team will be there to greet you.
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Who Should Attend?</h2>
+          <p>If any of these sound like you, this hour is for you.</p>
+        </div>
+        <div class="grid grid-3">
+          <div class="card"><h3>Parents of a child with special needs</h3><p>Whether your child is 3 or 33, put a plan in place now so they're cared for no matter what.</p></div>
+          <div class="card"><h3>Families relying on SSI or Medicaid</h3><p>Make sure your estate plan, life insurance and accounts don't accidentally cut off their benefits.</p></div>
+          <div class="card"><h3>Grandparents and relatives</h3><p>Learn how to leave a gift that helps your loved one instead of hurting their eligibility.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt">
+      <div class="wrap">
+        <div class="section-head"><h2>Common Questions</h2></div>
+        <div class="faq">
+          <details class="faq-item" open>
+            <summary>Is the workshop really free?</summary>
+            <p>Yes. There's no cost to attend and no obligation to buy anything.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Can I bring my spouse or a family member?</summary>
+            <p>Absolutely. Spouses, grandparents and future caregivers are all welcome. Just choose how many guests you're bringing when you register so we save enough seats.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Is this only for families of young children?</summary>
+            <p>No. It's for families at every stage, from parents of a newly diagnosed child to aging parents of an adult child who want a plan for when they're gone.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Will anyone try to sell me something?</summary>
+            <p>No. The workshop is educational. If you'd like to talk about your own family's situation afterward, you can book a free one-on-one conversation, but there's never any obligation.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How do I find the room?</summary>
+            <p>Head to 9200 E Mineral Ave in Centennial. The room is right inside the front door, and our team will be there to greet you and point the way.</p>
+          </details>
+          <details class="faq-item">
+            <summary>What should I bring?</summary>
+            <p>Nothing but yourself. Questions about your own family's situation are best saved for a free one-on-one conversation, which you can book after the workshop.</p>
+          </details>
+          <details class="faq-item">
+            <summary>What if I can't make it?</summary>
+            <p>Reply to your confirmation email or call <a href="tel:+17194135614">719-413-5614</a> and we'll let you know about the next date.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div>
+          <div class="footer-brand"><img src="img/tekwise-symbol-white.png" alt="" width="34" height="34"><span class="brand-name">TekWise<small>Partners</small></span></div>
+          <p>Colorado licensed insurance agency</p>
+        </div>
+        <div>
+          <p><a href="index.html">Home</a><br>
+          <a href="tel:+17194135614">719-413-5614</a><br>
+          <a href="mailto:evan@tekwisefinancial.com">evan@tekwisefinancial.com</a></p>
+        </div>
+      </div>
+      <div class="disclosure">
+        <p>TekWise Partners LLC is a licensed insurance agency in Colorado. Insurance products are offered through TekWise Partners LLC and its licensed agents.</p>
+        <p>TekWise Partners LLC, TekWise Financial Planners LLC (a Colorado state-registered investment adviser) and The Tax Tacticians LLC are affiliated companies under common ownership by Tetramorph Holdings LLC. Our common owner benefits when you use an affiliate's services. You are never required to use an affiliate.</p>
+        <p>TekWise Partners does not provide legal or tax advice. Workshops are educational. Information about public benefits is general; eligibility rules depend on each person's situation. Legal documents and legal advice are provided only by licensed attorneys. Integrated Trust Services and its attorneys are independent of TekWise Partners.</p>
+        <p>&copy; <span id="yr">2026</span> TekWise Partners LLC. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+  // ====== PASTE YOUR GOOGLE APPS SCRIPT WEB APP URL HERE ======
+  const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxlXmRAngbsiWg1-T_qKKrHytEklSl45pdfDe_yCTfZLvovNPjhSXqQVdh-TyK5ZDJ6/exec';
+  const WORKSHOP_KEY = 'special-needs'; // must match a key in WORKSHOPS in the Apps Script
+  // =============================================================
+
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  const form = document.getElementById('signup-form');
+  const box = document.getElementById('sessions');
+  const msg = document.getElementById('msg');
+  const btn = document.getElementById('submit-btn');
+  const PHONE = '719-413-5614';
+
+  function esc(s) { return String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+  function showError(t) { msg.textContent = t; msg.className = 'msg error'; }
+  function clearError() { msg.textContent = ''; msg.className = 'msg'; }
+
+  async function loadSessions() {
+    try {
+      const res = await fetch(SCRIPT_URL + '?action=sessions&workshop=' + encodeURIComponent(WORKSHOP_KEY));
+      const data = await res.json();
+      const list = (data && data.sessions) || [];
+      if (!list.length) {
+        box.innerHTML = `<div class="loading">No upcoming dates are open right now. Please call <a href="tel:+17194135614">${PHONE}</a> to be notified about the next workshop.</div>`;
+        btn.disabled = true;
+        return;
+      }
+      const firstOpen = list.findIndex(s => !s.full);
+      box.innerHTML = list.map((s, i) => {
+        const left = s.full ? '<span class="left">Full</span>'
+          : (s.seatsLeft !== null && s.seatsLeft <= 10 ? `<span class="left">Only ${s.seatsLeft} seat${s.seatsLeft === 1 ? '' : 's'} left</span>` : '');
+        return `<label class="session${s.full ? ' full' : ''}">
+          <input type="radio" name="sessionId" value="${esc(s.id)}" ${s.full ? 'disabled' : ''} ${i === firstOpen ? 'checked' : ''} required>
+          <div><strong>${esc(s.label)}</strong><span>${esc(s.venue)}, ${esc(s.address)}</span>${left}</div>
+        </label>`;
+      }).join('');
+    } catch (e) {
+      box.innerHTML = `<div class="loading">We couldn't load the workshop dates. Please refresh the page or call <a href="tel:+17194135614">${PHONE}</a>.</div>`;
+    }
+  }
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    clearError();
+    const fd = new FormData(form);
+    const email = String(fd.get('email') || '').trim();
+    if (!String(fd.get('firstName') || '').trim() || !String(fd.get('lastName') || '').trim()) return showError('Please enter your first and last name.');
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return showError('Please enter a valid email address.');
+    if (!fd.get('sessionId')) return showError('Please choose a workshop date.');
+    fd.set('source', location.href);
+
+    btn.disabled = true;
+    btn.textContent = 'Reserving your seat…';
+    try {
+      const res = await fetch(SCRIPT_URL, { method: 'POST', body: new URLSearchParams(fd) });
+      const data = await res.json();
+      if (!data.ok) throw new Error(data.error || 'Something went wrong.');
+      document.getElementById('success-when').innerHTML =
+        `<strong>${esc(fd.get('firstName'))}, you're all set for:</strong><br>${esc(data.workshopDate || '')}`;
+      document.getElementById('form-view').hidden = true;
+      document.getElementById('success-view').hidden = false;
+      document.getElementById('signup').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    } catch (err) {
+      showError((err && err.message && err.message !== 'Failed to fetch') ? err.message
+        : `We couldn't complete your registration. Please try again or call ${PHONE}.`);
+      btn.disabled = false;
+      btn.textContent = 'Reserve My Free Seat';
+      if (/filled up|available workshop date/i.test(err && err.message)) loadSessions();
+    }
+  });
+
+  loadSessions();
+  </script>
+</body>
+</html>
