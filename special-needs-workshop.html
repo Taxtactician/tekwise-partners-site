@@ -31,7 +31,7 @@
     .page-hero .form-card .when { color: var(--ink); }
     .form-card h2 { font-size: 1.4rem; margin-bottom: 4px; }
     .form-card .sub { color: var(--muted); font-size: .9rem; margin-bottom: 18px; }
-    .row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; align-items: end; }
     .field { margin-bottom: 14px; }
     .field label, .field legend { display: block; font-size: .85rem; font-weight: 500; color: var(--heading); margin-bottom: 5px; padding: 0; }
     .field .opt { font-weight: 400; color: var(--muted); }
@@ -159,7 +159,7 @@
               </div>
 
               <div class="field">
-                <label for="questions">Anything you'd like us to cover, or your loved one's age? <span class="opt">(optional)</span></label>
+                <label for="questions">Anything you'd like us to cover? <span class="opt">(optional)</span></label>
                 <textarea id="questions" name="questions" maxlength="1000"></textarea>
               </div>
 
